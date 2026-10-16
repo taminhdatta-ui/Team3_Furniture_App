@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#F4F4F6"
-    tools:context=".MainActivity">
+    tools:context="com.example.team3_furniture_app.MainActivity">
 
     <!-- Scrollable content -->
     <ScrollView
@@ -491,7 +491,7 @@
             <ImageView
                 android:layout_width="24dp"
                 android:layout_height="24dp"
-                android:src="@drawable/house_solid"
+                android:src="@drawable/ic_house_solid"
                 app:tint="#1B4D3E" />
 
             <TextView

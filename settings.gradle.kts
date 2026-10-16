@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Mobile App Furniture"
+rootProject.name = "Team3_Furniture_App"
 include(":app")
  

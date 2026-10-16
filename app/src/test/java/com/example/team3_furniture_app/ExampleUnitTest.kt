@@ -1,4 +1,4 @@
-package com.example.mobileappfurniture
+package com.example.team3_furniture_app
 
 import org.junit.Test
 

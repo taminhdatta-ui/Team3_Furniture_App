@@ -1,9 +1,11 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
-    <style name="Base.Theme.MobileAppFurniture" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    <style name="Base.Theme.Team3_Furniture_App" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">#EAEAEA</item>
+        <item name="android:colorBackground">#EAEAEA</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
     </style>
 
-    <style name="Theme.MobileAppFurniture" parent="Base.Theme.MobileAppFurniture" />
+    <style name="Theme.Team3_Furniture_App" parent="Base.Theme.Team3_Furniture_App" />
 </resources>

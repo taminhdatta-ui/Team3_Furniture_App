@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.mobileappfurniture"
+    namespace = "com.example.team3_furniture_app"
     compileSdk {
         version = release(37)
     }

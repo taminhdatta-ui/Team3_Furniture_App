@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Mobile App Furniture</string>
+    <string name="app_name">Team3_Furniture_App</string>
     <string name="product_detail_title">Product Detail ( Defualt)</string>
     <string name="modern_chair_title">Modern Chair</string>
     <string name="modern_chair_price">$185</string>
@@ -26,4 +26,5 @@
     <string name="red_color">Red color</string>
     <string name="_1">1</string>
     <string name="increase_quantity">Increase quantity</string>
+    <string name="hello_world_from_dat">Hello World from Dat!</string>
 </resources>
